@@ -1,0 +1,89 @@
+/* GLOBAL */
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#000;
+    color:white;
+}
+
+/* MAIN CONTAINER */
+.container{
+    padding:40px 60px;
+}
+
+/* TITLE */
+h1{
+    color:#e50914;
+    text-align:center;
+    margin-bottom:30px;
+    letter-spacing:1px;
+}
+
+/* SEARCH BOX */
+.search-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:40px;
+}
+
+.search-box input{
+    width:300px;
+    padding:12px;
+    border-radius:8px;
+    border:none;
+    background:#111;
+    color:white;
+    font-size:15px;
+}
+
+.search-box button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    background:#e50914;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.search-box button:hover{
+    background:#ff1e1e;
+}
+
+/* MOVIE GRID */
+.movies{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+    gap:25px;
+}
+
+/* MOVIE CARD */
+.movie-card{
+    background:#111;
+    padding:15px;
+    border-radius:10px;
+    transition:0.3s;
+    text-align:center;
+}
+
+.movie-card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px rgba(229,9,20,0.5);
+}
+
+.movie-card img{
+    width:100%;
+    border-radius:8px;
+}
+
+.movie-card h3{
+    margin:10px 0 5px;
+    font-size:16px;
+}
+
+.movie-card p{
+    color:#aaa;
+    font-size:14px;
+}
