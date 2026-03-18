@@ -1,23 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Movie Search App</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="container">
-    <h1>🎬 Movie Search App</h1>
+    <!-- HEADER -->
+    <h1>🎬 Movie Explorer </h1>
 
+    <!-- SEARCH SECTION -->
     <div class="search-box">
-        <input type="text" id="searchInput" placeholder="Enter movie name...">
+        <input type="text" id="searchInput" placeholder="Search for movies...">
         <button onclick="searchMovie()">Search</button>
     </div>
 
-    <div id="movies" class="movies"></div>
-</div>
+    <!-- LOADER -->
+    <div id="loader" class="loader"></div>
 
-<script src="script.js"></script>
+    <!-- MOVIES RESULT -->
+    <div id="movies"></div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Developed by Nithish Kumar</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
 </body>
+
 </html>
